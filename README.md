@@ -1,5 +1,7 @@
 # SoundScope
 
+![Portada SoundScope](https://raw.githubusercontent.com/rxy20500/soundscope/main/portada.png)
+
 SoundScope es un explorador musical estático para buscar canciones en el catálogo público de iTunes, escuchar vistas previas y guardar una colección personal en el navegador.
 
 ## Estructura
